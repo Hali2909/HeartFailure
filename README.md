@@ -1,2 +1,2 @@
 # HeartFailure
-Data analysis and machine learning applied
+machine learning applied
